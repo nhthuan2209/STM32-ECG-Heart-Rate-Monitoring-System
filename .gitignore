@@ -1,0 +1,22 @@
+# Keil MDK-ARM build artifacts
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.lnp
+*.map
+*.sct
+*.dep
+*.lst
+*.hex
+*.bin
+*.uvguix.*
+DebugConfig/
+firmware/stm32_dacn/MDK-ARM/dacn/
+
+# Python caches & generated logs
+__pycache__/
+*.pyc
+.venv/
+ecg_images/
